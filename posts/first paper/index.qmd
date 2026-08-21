@@ -1,0 +1,45 @@
+---
+title: "Welcome to My Blog"
+author: "Zhang Xiaoming"
+date: "2026-8-21"
+categories: [Machine Learning, Math, History]
+---
+
+Welcome to my blog! 
+
+I am a researcher focusing on **Machine Learning Interpretability**. Beyond algorithms and code, I also have a deep passion for **History** and **Mathematics**. 
+
+## 1. Math: Derived Categories
+
+As a test of the mathematical rendering on this blog, here is a commutative diagram showing a morphism between two distinguished triangles in a derived category:
+
+$$
+\begin{array}{ccccccc}
+X & \xrightarrow{\quad u \quad} & Y & \xrightarrow{\quad v \quad} & Z & \xrightarrow{\quad w \quad} & X[1] \\
+\downarrow {\scriptstyle f} & & \downarrow {\scriptstyle g} & & \downarrow {\scriptstyle h} & & \downarrow {\scriptstyle f[1]} \\
+X' & \xrightarrow{\quad u' \quad} & Y' & \xrightarrow{\quad v' \quad} & Z' & \xrightarrow{\quad w' \quad} & X'[1]
+\end{array}
+$$
+
+## 2. Code: Activation Function
+
+Here is a quick Python rendering test for a Sigmoid function:
+
+```{python}
+import numpy as np
+import matplotlib.pyplot as plt
+
+# Generate data for a Sigmoid function
+x = np.linspace(-10, 10, 100)
+y = 1 / (1 + np.exp(-x))
+
+# Create a clean plot
+plt.figure(figsize=(7, 4))
+plt.plot(x, y, color='royalblue', linewidth=2, label="Sigmoid")
+plt.title("Activation Function")
+plt.xlabel("x")
+plt.ylabel("f(x)")
+plt.legend()
+plt.grid(True, linestyle='--', alpha=0.4)
+plt.show()
+```
