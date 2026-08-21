@@ -1,0 +1,51 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "myblog",
+    "section": "",
+    "text": "Welcome to My Blog\n\n\n\nMachine Learning\n\nMath\n\nHistory\n\n\n\n\n\n\n\n\n\nAug 21, 2026\n\n\nZhang Xiaoming\n\n\n\n\n\n\n\n\n\n\n\n\nPost With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nAug 21, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nAug 18, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/post-with-code/index.html",
+    "href": "posts/post-with-code/index.html",
+    "title": "Post With Code",
+    "section": "",
+    "text": "This is a post with executable code."
+  },
+  {
+    "objectID": "posts/welcome/index.html",
+    "href": "posts/welcome/index.html",
+    "title": "Welcome To My Blog",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+  },
+  {
+    "objectID": "posts/first paper/index.html",
+    "href": "posts/first paper/index.html",
+    "title": "Welcome to My Blog",
+    "section": "",
+    "text": "Welcome to my blog!\nI am a researcher focusing on Machine Learning Interpretability. Beyond algorithms and code, I also have a deep passion for History and Mathematics."
+  },
+  {
+    "objectID": "posts/first paper/index.html#math-derived-categories",
+    "href": "posts/first paper/index.html#math-derived-categories",
+    "title": "Welcome to My Blog",
+    "section": "1. Math: Derived Categories",
+    "text": "1. Math: Derived Categories\nAs a test of the mathematical rendering on this blog, here is a commutative diagram showing a morphism between two distinguished triangles in a derived category:\n\\[\n\\begin{array}{ccccccc}\nX & \\xrightarrow{\\quad u \\quad} & Y & \\xrightarrow{\\quad v \\quad} & Z & \\xrightarrow{\\quad w \\quad} & X[1] \\\\\n\\downarrow {\\scriptstyle f} & & \\downarrow {\\scriptstyle g} & & \\downarrow {\\scriptstyle h} & & \\downarrow {\\scriptstyle f[1]} \\\\\nX' & \\xrightarrow{\\quad u' \\quad} & Y' & \\xrightarrow{\\quad v' \\quad} & Z' & \\xrightarrow{\\quad w' \\quad} & X'[1]\n\\end{array}\n\\]"
+  },
+  {
+    "objectID": "posts/first paper/index.html#code-the-classic-normalization-tensor",
+    "href": "posts/first paper/index.html#code-the-classic-normalization-tensor",
+    "title": "Welcome to My Blog",
+    "section": "2. Code: The Classic Normalization Tensor",
+    "text": "2. Code: The Classic Normalization Tensor\nTo test the code rendering capabilities, here is a visualization demonstrating why Transformers rely on Layer Normalization rather than Batch Normalization:"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this blog"
+  }
+]

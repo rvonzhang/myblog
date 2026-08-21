@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>myblog</title>
+<link>https://your-website-url.example.com/</link>
+<atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
+<description>A blog built with Quarto</description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Thu, 20 Aug 2026 16:00:00 GMT</lastBuildDate>
+<item>
+  <title>Welcome to My Blog</title>
+  <dc:creator>Zhang Xiaoming</dc:creator>
+  <link>https://your-website-url.example.com/posts/first paper/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Welcome to my blog!</p>
+<p>I am a researcher focusing on <strong>Machine Learning Interpretability</strong>. Beyond algorithms and code, I also have a deep passion for <strong>History</strong> and <strong>Mathematics</strong>.</p>
+<section id="math-derived-categories" class="level2">
+<h2 class="anchored" data-anchor-id="math-derived-categories">1. Math: Derived Categories</h2>
+<p>As a test of the mathematical rendering on this blog, here is a commutative diagram showing a morphism between two distinguished triangles in a derived category:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Barray%7D%7Bccccccc%7D%0AX%20&amp;%20%5Cxrightarrow%7B%5Cquad%20u%20%5Cquad%7D%20&amp;%20Y%20&amp;%20%5Cxrightarrow%7B%5Cquad%20v%20%5Cquad%7D%20&amp;%20Z%20&amp;%20%5Cxrightarrow%7B%5Cquad%20w%20%5Cquad%7D%20&amp;%20X%5B1%5D%20%5C%5C%0A%5Cdownarrow%20%7B%5Cscriptstyle%20f%7D%20&amp;%20&amp;%20%5Cdownarrow%20%7B%5Cscriptstyle%20g%7D%20&amp;%20&amp;%20%5Cdownarrow%20%7B%5Cscriptstyle%20h%7D%20&amp;%20&amp;%20%5Cdownarrow%20%7B%5Cscriptstyle%20f%5B1%5D%7D%20%5C%5C%0AX'%20&amp;%20%5Cxrightarrow%7B%5Cquad%20u'%20%5Cquad%7D%20&amp;%20Y'%20&amp;%20%5Cxrightarrow%7B%5Cquad%20v'%20%5Cquad%7D%20&amp;%20Z'%20&amp;%20%5Cxrightarrow%7B%5Cquad%20w'%20%5Cquad%7D%20&amp;%20X'%5B1%5D%0A%5Cend%7Barray%7D%0A"></p>
+</section>
+<section id="code-the-classic-normalization-tensor" class="level2">
+<h2 class="anchored" data-anchor-id="code-the-classic-normalization-tensor">2. Code: The Classic Normalization Tensor</h2>
+<p>To test the code rendering capabilities, here is a visualization demonstrating why Transformers rely on <strong>Layer Normalization</strong> rather than <strong>Batch Normalization</strong>:</p>
+<div id="d898bfae" class="cell" data-fig-format="svg" data-fig-height="2.2" data-fig-width="8" data-execution_count="1">
+<div class="cell-output cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://your-website-url.example.com/posts/first paper/index_files/figure-html/cell-2-output-1.png" class="quarto-figure quarto-figure-center figure-img" width="757" height="187"></p>
+</figure>
+</div>
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>Machine Learning</category>
+  <category>Math</category>
+  <category>History</category>
+  <guid>https://your-website-url.example.com/posts/first paper/</guid>
+  <pubDate>Thu, 20 Aug 2026 16:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Post With Code</title>
+  <dc:creator>Harlow Malloc</dc:creator>
+  <link>https://your-website-url.example.com/posts/post-with-code/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>This is a post with executable code.</p>
+
+
+
+ ]]></description>
+  <category>news</category>
+  <category>code</category>
+  <category>analysis</category>
+  <guid>https://your-website-url.example.com/posts/post-with-code/</guid>
+  <pubDate>Thu, 20 Aug 2026 16:00:00 GMT</pubDate>
+  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>Welcome To My Blog</title>
+  <dc:creator>Tristan O&#39;Malley</dc:creator>
+  <link>https://your-website-url.example.com/posts/welcome/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>This is the first post in a Quarto blog. Welcome!</p>
+<p><img src="https://your-website-url.example.com/posts/welcome/thumbnail.jpg" class="img-fluid"></p>
+<p>Since this post doesn’t specify an explicit <code>image</code>, the first image in the post will be used in the listing page of posts.</p>
+
+
+
+ ]]></description>
+  <category>news</category>
+  <guid>https://your-website-url.example.com/posts/welcome/</guid>
+  <pubDate>Mon, 17 Aug 2026 16:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
