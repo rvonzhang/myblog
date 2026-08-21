@@ -21,25 +21,85 @@ X' & \xrightarrow{\quad u' \quad} & Y' & \xrightarrow{\quad v' \quad} & Z' & \xr
 \end{array}
 $$
 
-## 2. Code: Activation Function
+## 2. Code: The Classic Normalization Tensor
 
-Here is a quick Python rendering test for a Sigmoid function:
+To test the code rendering capabilities, here is a visualization demonstrating why Transformers rely on **Layer Normalization** rather than **Batch Normalization**:
 
 ```{python}
+#| echo: false
+#| fig-align: center
+#| out-width: 100%
+#| fig-format: svg
+#| fig-width: 8
+#| fig-height: 2.2
+
 import numpy as np
 import matplotlib.pyplot as plt
+import matplotlib.patches as patches
+import matplotlib.colors as mcolors
 
-# Generate data for a Sigmoid function
-x = np.linspace(-10, 10, 100)
-y = 1 / (1 + np.exp(-x))
+# 尺寸交由网页 CSS 控制 (out-width: 100%)，输出无损 SVG 矢量图
+fig, axes = plt.subplots(1, 4, figsize=(8, 2.2))
+plt.subplots_adjust(left=0.02, right=0.98, bottom=0.15, top=0.9, wspace=0.1)
 
-# Create a clean plot
-plt.figure(figsize=(7, 4))
-plt.plot(x, y, color='royalblue', linewidth=2, label="Sigmoid")
-plt.title("Activation Function")
-plt.xlabel("x")
-plt.ylabel("f(x)")
-plt.legend()
-plt.grid(True, linestyle='--', alpha=0.4)
+titles = ['BatchNorm', 'LayerNorm', 'InstanceNorm', 'GroupNorm']
+# Dimensions of our "Tensor Cube"
+N, C, H = 4, 6, 6
+
+def draw_iso_cube(ax, x, y, z, dx, dy, dz, color, edgecolor='white', lw=0.5):
+    """Custom isometric projection renderer for perfectly sharp 3D cubes."""
+    px = x + y * 0.4
+    py = -z + y * 0.4
+    
+    # 3 Faces of the cube
+    front = patches.Polygon([(px, py), (px+dx, py), (px+dx, py-dz), (px, py-dz)], facecolor=color, edgecolor=edgecolor, lw=lw)
+    top = patches.Polygon([(px, py), (px+dx, py), (px+dx+dy*0.4, py+dy*0.4), (px+dy*0.4, py+dy*0.4)], facecolor=color, edgecolor=edgecolor, lw=lw)
+    right = patches.Polygon([(px+dx, py), (px+dx+dy*0.4, py+dy*0.4), (px+dx+dy*0.4, py-dz+dy*0.4), (px+dx, py-dz)], facecolor=color, edgecolor=edgecolor, lw=lw)
+    
+    # Elegant 3D shading (Top is lighter, Right is darker)
+    rgb = mcolors.to_rgb(color)
+    top.set_facecolor(tuple([min(1.0, c*1.15) for c in rgb]))
+    right.set_facecolor(tuple([c*0.85 for c in rgb]))
+    
+    ax.add_patch(front)
+    ax.add_patch(top)
+    ax.add_patch(right)
+
+# Render the 4 tensor cubes
+for idx, ax in enumerate(axes):
+    for y in range(N-1, -1, -1):
+        for z in range(H-1, -1, -1):
+            for x in range(C):
+                
+                # The Core Logic
+                if idx == 0:   # BatchNorm
+                    hl = (x == 2)
+                elif idx == 1: # LayerNorm
+                    hl = (y == 0)
+                elif idx == 2: # InstanceNorm
+                    hl = (y == 0 and x == 2)
+                else:          # GroupNorm
+                    hl = (y == 0 and 2 <= x <= 3)
+                
+                color = '#3b82f6' if hl else '#e5e7eb'
+                draw_iso_cube(ax, x, y, z, 1, 1, 1, color, edgecolor='white', lw=0.5)
+                
+    # Canvas limits tightly cropped
+    ax.set_xlim(-2.0, C + N*0.4 + 0.5)
+    ax.set_ylim(-H - 1.2, N*0.4 + 1.5)
+    ax.axis('off')
+    
+    ax.text(C/2, -H - 1.0, titles[idx], ha='center', va='top', fontsize=9, fontweight='bold', color='#374151')
+    
+    # Axes only on the first subplot
+    if idx == 0:
+        ox, oy = -1.2, 1.0
+        ax.annotate("", xy=(ox+1.8, oy), xytext=(ox, oy), arrowprops=dict(arrowstyle="->", color='#374151', lw=1.0))
+        ax.text(ox+2.0, oy, "C", va='center', ha='left', fontsize=8, fontweight='bold', color='#374151')
+        ax.annotate("", xy=(ox, oy-2.0), xytext=(ox, oy), arrowprops=dict(arrowstyle="->", color='#374151', lw=1.0))
+        ax.text(ox, oy-2.2, "H, W", va='top', ha='center', fontsize=8, fontweight='bold', color='#374151')
+        ax.annotate("", xy=(ox+1.0, oy+1.0), xytext=(ox, oy), arrowprops=dict(arrowstyle="->", color='#374151', lw=1.0))
+        ax.text(ox+1.1, oy+1.1, "N", va='bottom', ha='left', fontsize=8, fontweight='bold', color='#374151')
+
 plt.show()
 ```
